@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.xiuxin.app.BackupCryptoTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-13T08:54:28.931Z" hostname="MARK_XIE" time="0.358">
+  <properties/>
+  <testcase name="argon2id and pbkdf2 round trip succeeds and wrong password fails()" classname="com.xiuxin.app.BackupCryptoTest" time="0.312"/>
+  <testcase name="backup payload never includes qwen api key()" classname="com.xiuxin.app.BackupCryptoTest" time="0.035"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

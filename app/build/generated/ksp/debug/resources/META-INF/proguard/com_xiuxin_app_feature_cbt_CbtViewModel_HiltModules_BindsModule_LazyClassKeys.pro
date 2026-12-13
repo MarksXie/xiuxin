@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.xiuxin.app.feature.cbt.CbtViewModel

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.xiuxin.app.CrackAndHealingRulesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-13T08:54:29.298Z" hostname="MARK_XIE" time="0.007">
+  <properties/>
+  <testcase name="3 cracks in 30 days demotes and clears cracks while expired cracks do not count()" classname="com.xiuxin.app.CrackAndHealingRulesTest" time="0.004"/>
+  <testcase name="daily checkin does not accelerate healing while positive actions reduce 6h()" classname="com.xiuxin.app.CrackAndHealingRulesTest" time="0.001"/>
+  <testcase name="first relapse creates 1 crack and 72h healing without demotion()" classname="com.xiuxin.app.CrackAndHealingRulesTest" time="0.001"/>
+  <testcase name="relapse during active healing demotes and restarts 72h()" classname="com.xiuxin.app.CrackAndHealingRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

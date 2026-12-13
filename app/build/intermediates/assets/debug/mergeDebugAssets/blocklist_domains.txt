@@ -1,0 +1,30 @@
+# 内置基础域名名单（来自 StevenBlack hosts/alternates/porn，MIT License）
+# 完整名单可在「设置 -> 守护规则 -> 更新名单」从 GitHub 在线拉取更新
+pornhub.com
+xvideos.com
+xnxx.com
+xhamster.com
+redtube.com
+youporn.com
+spankbang.com
+eporner.com
+beeg.com
+tnaflix.com
+tube8.com
+chaturbate.com
+stripchat.com
+bongacams.com
+onlyfans.com
+rule34.xxx
+nhentai.net
+e-hentai.org
+hanime1.me
+91porn.com
+missav.com
+jable.tv
+javdb.com
+javbus.com
+avgle.com
+thisav.com
+madou.tv
+swag.live

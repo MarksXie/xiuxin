@@ -1,0 +1,3 @@
+-keep class net.zetetic.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keepattributes *Annotation*

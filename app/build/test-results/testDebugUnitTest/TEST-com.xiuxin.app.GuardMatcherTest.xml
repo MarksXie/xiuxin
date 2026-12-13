@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.xiuxin.app.GuardMatcherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T08:54:29.309Z" hostname="MARK_XIE" time="0.006">
+  <properties/>
+  <testcase name="matches app blacklist and subdomain with whitelist priority()" classname="com.xiuxin.app.GuardMatcherTest" time="0.002"/>
+  <testcase name="keyword matching requires min hits and respects whitelist()" classname="com.xiuxin.app.GuardMatcherTest" time="0.001"/>
+  <testcase name="30s debounce suppresses duplicate triggers from same source()" classname="com.xiuxin.app.GuardMatcherTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

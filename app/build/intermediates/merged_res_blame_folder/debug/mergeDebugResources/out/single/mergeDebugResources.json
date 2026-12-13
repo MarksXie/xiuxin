@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_fg_notes.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_fg_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_bg_starry.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_bg_starry.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_fg_diary.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_fg_diary.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_fg_habit.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_fg_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_fg_default.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_fg_default.xml"
+    },
+    {
+        "merged": "com.xiuxin.app-debug-70:/drawable-nodpi_bg_home_starry.jpg.flat",
+        "source": "com.xiuxin.app-main-72:/drawable-nodpi/bg_home_starry.jpg"
+    },
+    {
+        "merged": "com.xiuxin.app-debug-70:/drawable-nodpi_bg_home_ink.jpg.flat",
+        "source": "com.xiuxin.app-main-72:/drawable-nodpi/bg_home_ink.jpg"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\drawable_ic_launcher_bg_ink.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\drawable\\ic_launcher_bg_ink.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\mipmap-anydpi-v26_ic_launcher_default.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\mipmap-anydpi-v26\\ic_launcher_default.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\mipmap-anydpi-v26_ic_launcher_habit.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\mipmap-anydpi-v26\\ic_launcher_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\mipmap-anydpi-v26_ic_launcher_notes.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\mipmap-anydpi-v26\\ic_launcher_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-debug-70:\\mipmap-anydpi-v26_ic_launcher_diary.xml.flat",
+        "source": "C:\\Users\\xqp17\\.gradle\\daemon\\9.5.0\\com.xiuxin.app-main-72:\\mipmap-anydpi-v26\\ic_launcher_diary.xml"
+    }
+]
