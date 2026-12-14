@@ -1,1 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.xiuxin.app.feature.relapse.RelapseViewModel

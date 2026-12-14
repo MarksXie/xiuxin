@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.xiuxin.app.SosAndXpRulesTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-13T08:54:29.333Z" hostname="MARK_XIE" time="0.076">
-  <properties/>
-  <testcase name="streak calculation and milestone grants only once per round()" classname="com.xiuxin.app.SosAndXpRulesTest" time="0.075"/>
-  <testcase name="sos requires at least 5 minutes and both scores()" classname="com.xiuxin.app.SosAndXpRulesTest" time="0.0"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
