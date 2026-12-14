@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.room.Room
 import com.xiuxin.app.core.crypto.KeystoreCrypto
 import com.xiuxin.app.core.time.SystemLogicalClock
+import com.xiuxin.app.core.time.SystemTimeTickSource
 import com.xiuxin.app.data.db.XiuxinDao
 import com.xiuxin.app.data.db.XiuxinDatabase
 import com.xiuxin.app.data.repo.CultivationRepositoryImpl
@@ -11,6 +12,7 @@ import com.xiuxin.app.data.repo.SettingsRepository
 import com.xiuxin.app.domain.repository.CultivationRepository
 import com.xiuxin.app.domain.repository.DomainSettingsGateway
 import com.xiuxin.app.domain.time.LogicalClock
+import com.xiuxin.app.domain.time.TimeTickSource
 import com.xiuxin.app.domain.usecase.*
 import dagger.Binds
 import dagger.Module
@@ -37,6 +39,10 @@ abstract class RepositoryBindingsModule {
     @Binds
     @Singleton
     abstract fun bindLogicalClock(impl: SystemLogicalClock): LogicalClock
+
+    @Binds
+    @Singleton
+    abstract fun bindTimeTickSource(impl: SystemTimeTickSource): TimeTickSource
 }
 
 @Module
@@ -88,8 +94,9 @@ object AppModule {
     fun provideObserveCultivationStateUseCase(
         repo: CultivationRepository,
         settings: DomainSettingsGateway,
-        clock: LogicalClock
-    ): ObserveCultivationStateUseCase = ObserveCultivationStateUseCase(repo, settings, clock)
+        clock: LogicalClock,
+        timeTickSource: TimeTickSource
+    ): ObserveCultivationStateUseCase = ObserveCultivationStateUseCase(repo, settings, clock, timeTickSource)
 
     @Provides
     @Singleton

@@ -10,6 +10,7 @@ import com.xiuxin.app.domain.repository.CultivationRepository
 import com.xiuxin.app.domain.rules.HomeDashboardStats
 import com.xiuxin.app.domain.rules.HomeStatsRules
 import com.xiuxin.app.domain.time.LogicalClock
+import com.xiuxin.app.domain.time.TimeTickSource
 import com.xiuxin.app.domain.usecase.ObserveCultivationStateUseCase
 import com.xiuxin.app.domain.usecase.StateEvaluator
 import com.xiuxin.app.guard.GuardStatusTracker
@@ -48,7 +49,8 @@ class HomeViewModel @Inject constructor(
     repo: CultivationRepository,
     settingsRepo: SettingsRepository,
     private val evaluator: StateEvaluator,
-    private val clock: LogicalClock
+    private val clock: LogicalClock,
+    private val timeTickSource: TimeTickSource
 ) : ViewModel() {
 
     private var prevHealingActive = false
@@ -68,8 +70,9 @@ class HomeViewModel @Inject constructor(
         rawDataFlow,
         settingsRepo.settingsFlow,
         GuardStatusTracker.serviceConnected,
-        _healingJustCompleted
-    ) { bundle, settings, guardConnected, healedAnim ->
+        _healingJustCompleted,
+        timeTickSource.ticks
+    ) { bundle, settings, guardConnected, healedAnim, _ ->
         val nowActive = bundle.cultivation.healingSession?.status == HealingStatus.ACTIVE
         if (prevHealingActive && !nowActive && bundle.cultivation.activeCracksCount >= 0) {
             _healingJustCompleted.value = true
@@ -101,6 +104,7 @@ class HomeViewModel @Inject constructor(
     )
 
     fun refreshState() {
+        timeTickSource.pulse()
         viewModelScope.launch {
             evaluator.syncTimeDrivenState()
         }

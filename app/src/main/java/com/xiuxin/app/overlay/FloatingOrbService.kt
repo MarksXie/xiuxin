@@ -35,7 +35,10 @@ import com.xiuxin.app.data.repo.AppSettings
 import com.xiuxin.app.data.repo.SettingsRepository
 import com.xiuxin.app.domain.model.CultivationLevels
 import com.xiuxin.app.domain.model.CultivationState
+import com.xiuxin.app.domain.time.LogicalClock
+import com.xiuxin.app.domain.time.TimeTickSource
 import com.xiuxin.app.domain.usecase.ObserveCultivationStateUseCase
+import com.xiuxin.app.domain.usecase.StateEvaluator
 import com.xiuxin.app.guard.GuardStatusTracker
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.*
@@ -74,6 +77,9 @@ class FloatingOrbService : Service() {
     @Inject lateinit var observeCultivationState: ObserveCultivationStateUseCase
     @Inject lateinit var settingsRepo: SettingsRepository
     @Inject lateinit var notificationManager: XiuxinNotificationManager
+    @Inject lateinit var timeTickSource: TimeTickSource
+    @Inject lateinit var evaluator: StateEvaluator
+    @Inject lateinit var clock: LogicalClock
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private lateinit var windowManager: WindowManager
@@ -244,6 +250,7 @@ class FloatingOrbService : Service() {
 
     private fun observeStates() {
         var appliedInitialPos = false
+        var lastObservedLogicalDate = clock.currentLogicalDate()
         scope.launch {
             combine(
                 observeCultivationState(),
@@ -256,6 +263,11 @@ class FloatingOrbService : Service() {
                 if (!state.settings.floatingOrbEnabled || !Settings.canDrawOverlays(this@FloatingOrbService)) {
                     stopSelf()
                     return@collect
+                }
+                val nowLogicalDate = clock.currentLogicalDate()
+                if (nowLogicalDate != lastObservedLogicalDate) {
+                    lastObservedLogicalDate = nowLogicalDate
+                    launch(Dispatchers.IO) { evaluator.syncTimeDrivenState() }
                 }
                 currentCultivation = state.cultivation
                 currentSettings = state.settings
@@ -297,6 +309,7 @@ class FloatingOrbService : Service() {
                     if (orbView.visibility != View.VISIBLE) {
                         orbView.visibility = View.VISIBLE
                         orbView.alpha = 1f
+                        timeTickSource.pulse()
                         scheduleIdleDim()
                     }
                 }
@@ -323,6 +336,7 @@ class FloatingOrbService : Service() {
             scheduleIdleDim()
             return
         }
+        timeTickSource.pulse()
         cancelIdleDim()
         orbView.alpha = 1f
 

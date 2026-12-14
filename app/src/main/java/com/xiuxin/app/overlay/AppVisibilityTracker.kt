@@ -11,19 +11,24 @@ object AppVisibilityTracker : Application.ActivityLifecycleCallbacks {
     private val _isAppInForeground = MutableStateFlow(false)
     val isAppInForeground: StateFlow<Boolean> = _isAppInForeground.asStateFlow()
 
+    @Volatile
+    var onVisibilityChanged: (() -> Unit)? = null
+
     private var startedCount = 0
 
     override fun onActivityStarted(activity: Activity) {
         startedCount++
-        if (startedCount > 0) {
+        if (startedCount > 0 && !_isAppInForeground.value) {
             _isAppInForeground.value = true
+            onVisibilityChanged?.invoke()
         }
     }
 
     override fun onActivityStopped(activity: Activity) {
         startedCount = (startedCount - 1).coerceAtLeast(0)
-        if (startedCount == 0) {
+        if (startedCount == 0 && _isAppInForeground.value) {
             _isAppInForeground.value = false
+            onVisibilityChanged?.invoke()
         }
     }
 
